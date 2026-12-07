@@ -15,13 +15,4 @@ Mục tiêu chính khi làm repo này là để nắm chắc cách chia bố c�
 - **Trang tài khoản (`login.html`):**
   - Gộp chung form Đăng nhập và Đăng ký thành 2 cột song song trên cùng một màn hình.
 
-## Cấu trúc thư mục
 
-```text
-coffee-shop-html-css/
-├── index.html          # Trang chủ
-├── shop.html           # Trang danh sách sản phẩm
-├── login.html          # Trang đăng nhập & đăng ký
-├── style.css           # File CSS dùng chung cho cả 3 trang
-├── hero-banner.jpg     # Ảnh nền banner chính
-└── README.md
