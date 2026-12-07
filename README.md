@@ -1,6 +1,6 @@
 # WILD PINE COFFEE
 
-Website giới thiệu và bán cà phê rang xay, trà và dụng cụ pha chế theo phong cách tối giản. Dự án được viết bằng HTML, CSS thuần và một ít JavaScript để xử lý các tương tác cơ bản trên giao diện.
+Website giới thiệu và bán cà phê rang xay, trà và dụng cụ pha chế theo phong cách tối giản. Dự án được viết bằng HTML, CSS thuần kết hợp cùng với AI tạo ảnh để có thể cho ra một trang web đúng vibe và thể hiện được đúng phong cách của một brand cà phê specialty.
 
 **Link chạy thử (GitHub Pages):** (https://nlhnam.github.io/static-website-with-html-css/)
 
