@@ -1,18 +1,36 @@
-# Wild Pine Coffee
+# WILD PINE COFFEE
 
-Project tự luyện tập dựng giao diện web bán cà phê bằng **HTML5 và CSS3 thuần** (không dùng framework hay JavaScript). Giao diện của trang được mình tham khảo và làm lại theo phong cách tối giản của Blue Bottle Coffee.
+Website giới thiệu và bán cà phê rang xay, trà và dụng cụ pha chế theo phong cách tối giản. Dự án được viết bằng HTML, CSS thuần và một ít JavaScript để xử lý các tương tác cơ bản trên giao diện.
 
-Mục tiêu chính khi làm repo này là để nắm chắc cách chia bố cục với Flexbox, CSS Grid và quản lý file CSS sao cho gọn, dễ sửa.
+**Link chạy thử (GitHub Pages):** (https://nlhnam.github.io/static-website-with-html-css/)
 
-## Các trang đã làm
+---
 
-- **Trang chủ (`index.html`):**
-  - Thanh menu trên cùng dính cố định khi cuộn trang (`position: sticky`).
-  - Banner chính với hình barista pha pour-over, phủ một lớp gradient tối bên trái để chữ trắng nổi rõ.
-  - Khu vực *Holiday Best Sellers* chia 4 cột, có hiệu ứng hover hiện nút thêm vào giỏ hàng.
-- **Trang cửa hàng (`shop.html`):**
-  - Banner ngang đầu trang và lưới hiển thị 9 sản phẩm (3x3).
-- **Trang tài khoản (`login.html`):**
-  - Gộp chung form Đăng nhập và Đăng ký thành 2 cột song song trên cùng một màn hình.
+## Tiến độ hiện tại
 
+Các trang và chức năng đã hoàn thiện tới thời điểm này:
 
+- **Trang chủ (`index.html`):** Thanh điều hướng cố định, banner chính, khu vực giới thiệu sản phẩm nổi bật và chân trang dùng chung.
+- **Cửa hàng & Sản phẩm (`shop.html`, `best-sellers.html`, `product-detail.html`):** Danh mục sản phẩm chia lưới, lọc nhóm sản phẩm bán chạy và trang xem thông tin chi tiết từng loại hạt.
+- **Câu chuyện thương hiệu (`our-story.html`):** Giới thiệu về nguồn gốc cà phê, quy trình rang và thông tin liên hệ.
+- **Tài khoản & Giỏ hàng (`login.html`, `register.html`, `cart.html`, `checkout.html`):** Giao diện đăng nhập, đăng ký và luồng kiểm tra giỏ hàng, thanh toán.
+
+---
+
+## Cấu trúc thư mục
+
+```text
+wild-pine-coffee/
+├── index.html            # Trang chủ
+├── shop.html             # Trang cửa hàng
+├── best-sellers.html     # Sản phẩm bán chạy
+├── product-detail.html   # Chi tiết sản phẩm
+├── gifts.html            # Trang quà tặng & tự phối hộp quà
+├── our-story.html        # Câu chuyện thương hiệu
+├── login.html            # Đăng nhập
+├── register.html         # Đăng ký
+├── cart.html             # Giỏ hàng
+├── checkout.html         # Thanh toán
+├── style.css             # CSS định dạng chung cho toàn bộ trang
+├── images/               # Hình ảnh sản phẩm và logo
+└── README.md
