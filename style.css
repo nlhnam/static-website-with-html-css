@@ -1692,9 +1692,9 @@ body {
 
 .story-title {
   font-size: 28px;
-  font-weight: 600;
-  letter-spacing: 0.5px;
-  color: #0098db;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  color: #333333;
   line-height: 1.35;
   margin-bottom: 30px;
 }
@@ -1866,15 +1866,6 @@ body {
   gap: 6px;
 }
 
-.top1-sub {
-  display: inline-block;
-  font-size: 11.5px;
-  font-weight: 700;
-  letter-spacing: 2px;
-  color: #0098db;
-  margin-bottom: 10px;
-}
-
 .top1-title {
   font-size: 28px;
   font-weight: 700;
@@ -1885,7 +1876,7 @@ body {
 
 .top1-price {
   font-size: 22px;
-  font-weight: 700;
+  font-weight: 500;
   color: #212121;
   margin-bottom: 18px;
 }
@@ -1932,7 +1923,7 @@ body {
   font-size: 13px;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 1.2px;
+  letter-spacing: 1px;
   text-decoration: none;
   transition: all 0.2s ease;
 }
@@ -1944,18 +1935,19 @@ body {
 }
 
 .btn-primary:hover {
-  background-color: #007eb7;
-  border-color: #007eb7;
+  background-color: #ffffff;
+  border-color: #0098db;
+  color: #0098db;
 }
 
 .btn-outline {
   background-color: #ffffff;
-  color: #212121;
-  border: 1px solid #212121;
+  color: #0098db;
+  border: 1px solid #0098db;
 }
 
 .btn-outline:hover {
-  background-color: #212121;
+  background-color: #0098db;
   color: #ffffff;
 }
 
